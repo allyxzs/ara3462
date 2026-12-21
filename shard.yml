@@ -1,0 +1,10 @@
+name: ara3462
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Seed Starting Sowing Calendar — turns a sowing day for seed trays into germination, harvest and succession dates (ARA 3462, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3462:
+    main: src/main.cr
